@@ -1,4 +1,5 @@
 source_id,source_url,prefecture,municipality,address,asking_price_jpy,property_type,building_sqm,land_sqm,features,retrieved_at
+hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,三岳町1-28,7800000,Residential / sale,106.01,172.41,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,清原1-6-16,11800000,Residential / sale,113.85,203.32,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,取上5-10-19、10-19先,1000000,Residential / sale,148.96,134.01,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,青樹町20-28,1800000,Residential / sale,74.95,179.63,,
@@ -18,7 +19,7 @@ hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiy
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,南富田町,2900000,Residential / sale,101.87,174.58,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,城南,6000000,Residential / sale,119.0,165.82,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,石渡,9800000,Residential / sale,150.71,294.12,,
-hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,俵元1-4-9、15,15800000,Residential / sale,117.19,167.04,,
+hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,俵元,15800000,Residential / sale,117.19,167.04,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,浜の町東,9000000,Residential / sale,,285.32,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,桔梗野1-20-10☆,2800000,Residential / sale,92.67,137.83,,
 hirosaki_area_bank,https://www.city.hirosaki.aomori.jp/akiyabank-8/hirosaki/akiya.html,Aomori,Hirosaki,稲田2-10-12☆,12670000,Residential / sale,63.18,246.56,,
