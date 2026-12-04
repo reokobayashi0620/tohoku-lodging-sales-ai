@@ -3,42 +3,42 @@
     "label": "Iwate / Iwate Town",
     "status": "ok",
     "listings": 5,
-    "checked_at": "2026-12-03T21:42:14.594241+00:00",
+    "checked_at": "2026-12-04T11:11:19.062429+00:00",
     "detail": "ok"
   },
   "aomori": {
     "label": "Aomori / Hirosaki Area",
     "status": "ok",
     "listings": 242,
-    "checked_at": "2026-12-03T21:42:22.546611+00:00",
+    "checked_at": "2026-12-04T11:11:26.170294+00:00",
     "detail": "ok"
   },
   "miyagi": {
     "label": "Miyagi / Kurihara",
     "status": "ok",
     "listings": 15,
-    "checked_at": "2026-12-03T21:42:23.047744+00:00",
+    "checked_at": "2026-12-04T11:11:26.734524+00:00",
     "detail": "ok"
   },
   "akita": {
     "label": "Akita / Kazuno",
     "status": "ok",
     "listings": 91,
-    "checked_at": "2026-12-03T21:44:26.330488+00:00",
+    "checked_at": "2026-12-04T11:13:16.441671+00:00",
     "detail": "ok"
   },
   "yamagata": {
     "label": "Yamagata / Tendo",
     "status": "ok",
     "listings": 9,
-    "checked_at": "2026-12-03T21:44:27.851750+00:00",
+    "checked_at": "2026-12-04T11:13:17.116605+00:00",
     "detail": "ok"
   },
   "fukushima": {
     "label": "Fukushima / Date City",
     "status": "ok",
     "listings": 9,
-    "checked_at": "2026-12-03T21:44:28.400060+00:00",
+    "checked_at": "2026-12-04T11:13:17.820916+00:00",
     "detail": "ok"
   }
 }
