@@ -1,10 +1,11 @@
 {
   "sitemap_status": 200,
-  "url_count": 334,
+  "url_count": 337,
   "properties": {
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-06aff3753da65a51.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-081f5ded6e67bd7e.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-09855c169c89c124.html": 200,
+    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-0ab4d12aed521e27.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-14845302115ed31e.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-179f6cf0c488dd26.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-1a6bc3a55b0f6f92.html": 200,
@@ -90,6 +91,7 @@
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-d85f0566cb27997a.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-d988ebc52d9d7d96.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-dd11dc227f039442.html": 200,
+    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-e2cc0ec2a009e41c.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-e8f26028a76355a1.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-eb290343c25da4a0.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-ec6a53a441ac06c2.html": 200,
@@ -244,6 +246,7 @@
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-9b0e7dbbcc0550b2.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-a5cc2b7f59b005ea.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-a67a0e3f5bf2447a.html": 200,
+    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-d44d93d39b45edc0.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-d70b633642e1ea88.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-dc2a344679d05ebd.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-dd8bfb4be4ae20d2.html": 200,
@@ -331,8 +334,8 @@
   },
   "prefectures": {
     "青森": {
-      "total": 179,
-      "ok": 179,
+      "total": 180,
+      "ok": 180,
       "errors": []
     },
     "岩手": {
@@ -346,8 +349,8 @@
       "errors": []
     },
     "秋田": {
-      "total": 99,
-      "ok": 99,
+      "total": 101,
+      "ok": 101,
       "errors": []
     },
     "山形": {
