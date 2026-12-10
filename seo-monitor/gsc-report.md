@@ -1,5 +1,5 @@
 # Google Search Console インデックス監視
-実行日時（UTC）: 2026-12-09T11:59:51.232256+00:00
+実行日時（UTC）: 2026-12-10T14:53:31.071374+00:00
 
 - 青森: 登録判定PASS 0/1 件、APIエラー 0 件
 - 岩手: 登録判定PASS 0/1 件、APIエラー 0 件
@@ -12,7 +12,6 @@
 
 前回からの状態変化（既存URL）: 0 件
 
-新規検査URL: 1 件
-- https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-0ab4d12aed521e27.html
+新規検査URL: 0 件
 
 ※ URL Inspection APIのGoogle保存済み情報であり、ライブ検査ではありません。
