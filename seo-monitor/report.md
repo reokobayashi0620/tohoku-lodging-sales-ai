@@ -1,5 +1,5 @@
 # NexT DooR 公開ページ監視
-実行日: 2026-12-09T11:27:40.476582+00:00
+実行日: 2026-12-10T14:30:23.777401+00:00
 サイトマップHTTP: 200
 サイトマップURL数: 337
 鹿角市HTTP: 200
@@ -13,8 +13,5 @@
 - 福島: HTTP 200 = 9/9件、異常 0件
 
 ## 前回との差分
-- https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-0ab4d12aed521e27.html: 新規 → 200
-- https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-e2cc0ec2a009e41c.html: 新規 → 200
-- https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-kuroishi-d44d93d39b45edc0.html: 新規 → 200
 
 ※ HTTP検査であり、Googleのインデックス登録・登録除外・クロール統計を示すものではありません。
