@@ -4,9 +4,9 @@ Generated automatically. A failed source is visible here and is not silently tre
 
 | Source | Status | Listings | Checked (UTC) | Detail |
 |---|---|---:|---|---|
-| Iwate / Iwate Town | ok | 5 | 2026-12-10T10:40:13.202735+00:00 | ok |
-| Aomori / Hirosaki Area | ok | 219 | 2026-12-10T10:40:18.930524+00:00 | ok |
-| Miyagi / Kurihara | ok | 15 | 2026-12-10T10:40:19.320725+00:00 | ok |
-| Akita / Kazuno | ok | 93 | 2026-12-10T10:41:43.996632+00:00 | ok |
-| Yamagata / Tendo | ok | 9 | 2026-12-10T10:41:44.473144+00:00 | ok |
-| Fukushima / Date City | ok | 9 | 2026-12-10T10:41:44.952686+00:00 | ok |
+| Iwate / Iwate Town | ok | 5 | 2026-12-11T11:42:26.781707+00:00 | ok |
+| Aomori / Hirosaki Area | ok | 219 | 2026-12-11T11:42:34.297463+00:00 | ok |
+| Miyagi / Kurihara | ok | 15 | 2026-12-11T11:42:34.733466+00:00 | ok |
+| Akita / Kazuno | ok | 93 | 2026-12-11T11:44:42.179627+00:00 | ok |
+| Yamagata / Tendo | ok | 9 | 2026-12-11T11:44:42.866476+00:00 | ok |
+| Fukushima / Date City | ok | 9 | 2026-12-11T11:44:43.432095+00:00 | ok |
