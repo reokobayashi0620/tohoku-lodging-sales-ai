@@ -4,9 +4,9 @@ Generated automatically. A failed source is visible here and is not silently tre
 
 | Source | Status | Listings | Checked (UTC) | Detail |
 |---|---|---:|---|---|
-| Iwate / Iwate Town | ok | 5 | 2026-12-15T16:09:29.486975+00:00 | ok |
-| Aomori / Hirosaki Area | ok | 219 | 2026-12-15T16:09:36.310415+00:00 | ok |
-| Miyagi / Kurihara | ok | 15 | 2026-12-15T16:09:36.839265+00:00 | ok |
-| Akita / Kazuno | ok | 93 | 2026-12-15T16:11:21.532708+00:00 | ok |
-| Yamagata / Tendo | ok | 9 | 2026-12-15T16:11:22.355076+00:00 | ok |
-| Fukushima / Date City | ok | 9 | 2026-12-15T16:11:23.862998+00:00 | ok |
+| Iwate / Iwate Town | failed | 0 | 2026-12-16T09:56:13.959126+00:00 | urllib.error.URLError: <urlopen error timed out> |
+| Aomori / Hirosaki Area | ok | 219 | 2026-12-16T09:56:22.148784+00:00 | ok |
+| Miyagi / Kurihara | ok | 15 | 2026-12-16T09:56:22.482813+00:00 | ok |
+| Akita / Kazuno | ok | 93 | 2026-12-16T09:58:25.664983+00:00 | ok |
+| Yamagata / Tendo | ok | 9 | 2026-12-16T09:58:26.257980+00:00 | ok |
+| Fukushima / Date City | ok | 9 | 2026-12-16T09:58:26.648566+00:00 | ok |
