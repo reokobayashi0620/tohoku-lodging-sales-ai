@@ -1,7 +1,8 @@
 {
   "sitemap_status": 200,
-  "url_count": 359,
+  "url_count": 360,
   "properties": {
+    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-02f6e0a421a82070.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-06aff3753da65a51.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-081f5ded6e67bd7e.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-09855c169c89c124.html": 200,
@@ -315,7 +316,7 @@
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-225.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-227.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-228.html": 200,
-    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-230.html": 200,
+    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-230.html": 503,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-231.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-240.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-241.html": 200,
@@ -367,12 +368,17 @@
     },
     "宮城": {
       "total": 37,
-      "ok": 37,
-      "errors": []
+      "ok": 36,
+      "errors": [
+        {
+          "url": "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/miyagi-kurihara-230.html",
+          "status": 503
+        }
+      ]
     },
     "秋田": {
-      "total": 101,
-      "ok": 101,
+      "total": 102,
+      "ok": 102,
       "errors": []
     },
     "山形": {
