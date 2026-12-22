@@ -44,7 +44,7 @@
     "lastCrawlTime": null,
     "googleCanonical": null
   },
-  "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-06aff3753da65a51.html": {
+  "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-02f6e0a421a82070.html": {
     "verdict": "NEUTRAL",
     "coverageState": "URL が Google に認識されていません",
     "indexingState": "INDEXING_STATE_UNSPECIFIED",
@@ -63,6 +63,15 @@
     "googleCanonical": null
   },
   "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/fukushima-date-04aa3fa4baee8d3f.html": {
+    "verdict": "NEUTRAL",
+    "coverageState": "URL が Google に認識されていません",
+    "indexingState": "INDEXING_STATE_UNSPECIFIED",
+    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "lastCrawlTime": null,
+    "googleCanonical": null
+  },
+  "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-06aff3753da65a51.html": {
     "verdict": "NEUTRAL",
     "coverageState": "URL が Google に認識されていません",
     "indexingState": "INDEXING_STATE_UNSPECIFIED",
@@ -522,15 +531,6 @@
     "googleCanonical": null
   },
   "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-7d50ce65c4c808ce.html": {
-    "verdict": "NEUTRAL",
-    "coverageState": "URL が Google に認識されていません",
-    "indexingState": "INDEXING_STATE_UNSPECIFIED",
-    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-    "lastCrawlTime": null,
-    "googleCanonical": null
-  },
-  "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-7efcd8fd22b92317.html": {
     "verdict": "NEUTRAL",
     "coverageState": "URL が Google に認識されていません",
     "indexingState": "INDEXING_STATE_UNSPECIFIED",
