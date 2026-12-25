@@ -1,6 +1,6 @@
 {
   "sitemap_status": 200,
-  "url_count": 362,
+  "url_count": 363,
   "properties": {
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-02f6e0a421a82070.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-06aff3753da65a51.html": 200,
@@ -222,6 +222,7 @@
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-itayanagi-1dafeeb21e8e62f1.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-itayanagi-30e07effb09a75a0.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-itayanagi-31c5c7f543feb3d0.html": 200,
+    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-itayanagi-33c999363cca1e27.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-itayanagi-6e105c565794fc47.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-itayanagi-8155d24e0b5cf147.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/aomori-itayanagi-82c2040db77e6781.html": 200,
@@ -359,8 +360,8 @@
   },
   "prefectures": {
     "青森": {
-      "total": 180,
-      "ok": 180,
+      "total": 181,
+      "ok": 181,
       "errors": []
     },
     "岩手": {
