@@ -1,6 +1,6 @@
 {
   "sitemap_status": 200,
-  "url_count": 363,
+  "url_count": 364,
   "properties": {
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-02f6e0a421a82070.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-06aff3753da65a51.html": 200,
@@ -101,6 +101,7 @@
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-f37e21cac3298577.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-f496f726b37f57ee.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-f689a80a94247da6.html": 200,
+    "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-f9dac8ca5cf544f1.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-fb8d2e8d24a3fd39.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-fbc935fde5eecbc7.html": 200,
     "https://reokobayashi0620.github.io/tohoku-lodging-sales-ai/properties/akita-kazuno-fc3004b98019d839.html": 200,
@@ -375,8 +376,8 @@
       "errors": []
     },
     "秋田": {
-      "total": 103,
-      "ok": 103,
+      "total": 104,
+      "ok": 104,
       "errors": []
     },
     "山形": {
